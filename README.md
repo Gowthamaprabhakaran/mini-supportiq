@@ -41,7 +41,7 @@ It implements a TF-IDF with Logistic Regression baseline model and an improved f
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/Gowthamaprabhakaran/mini-supportiq.git
 cd mini-supportiq
 ```
 

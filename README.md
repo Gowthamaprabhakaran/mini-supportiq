@@ -8,7 +8,19 @@ The project uses Natural Language Processing (NLP) techniques to classify custom
 
 It implements a TF-IDF with Logistic Regression baseline model and an improved fine-tuned DistilBERT model. The application provides predicted intent, confidence score, prediction status and top 3 possible intents.
 
-## 2. Key Features
+## 2. 🚀 Live Demo
+
+**Try Mini-SupportIQ:** [Launch Live Application](https://mini-supportiq.streamlit.app/)
+
+Mini-SupportIQ is publicly deployed using Streamlit Community Cloud. Users can enter banking-related customer queries and view:
+
+- Predicted customer intent
+- Prediction confidence score
+- Top 3 predicted intents
+
+**Source Code:** [GitHub Repository](https://github.com/Gowthamaprabhakaran/mini-supportiq)
+
+## 3. Key Features
 
 - Classifies banking customer enquiries into 77 intent categories.
 - Implements TF-IDF and Logistic Regression as a baseline model.
@@ -20,7 +32,7 @@ It implements a TF-IDF with Logistic Regression baseline model and an improved f
 - Provides an interactive Streamlit web application.
 - Includes data preparation, model training and evaluation workflows.
 
-## 3. Technologies Used
+## 4. Technologies Used
 
 | Category | Technologies |
 |---|---|
@@ -36,7 +48,7 @@ It implements a TF-IDF with Logistic Regression baseline model and an improved f
 | Model Serialization | Joblib |
 | Web Application | Streamlit |
 
-## 4. Installation and Setup
+## 5. Installation and Setup
 
 ### Step 1: Clone the Repository
 
@@ -65,7 +77,7 @@ For Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-## 5. How to Run the Project
+## 6. How to Run the Project
 
 Run the main application from the project root directory:
 
@@ -111,7 +123,7 @@ Launches the Mini-SupportIQ web interface.
 
 The improved DistilBERT model is already included in the project, so it does not need to be retrained to run predictions.
 
-## 6. Dataset Description
+## 7. Dataset Description
 
 **Dataset:** BANKING77
 
@@ -130,7 +142,7 @@ The original training dataset is divided into training and validation datasets u
 
 The test dataset is used for final model evaluation.
 
-## 7. Project Architecture
+## 8. Project Architecture
 
 The project follows a modular Python architecture.
 
@@ -142,7 +154,7 @@ The project follows a modular Python architecture.
 4. **Prediction:** Processes customer queries and generates intent predictions with confidence scores.
 5. **User Interface:** Provides terminal-based prediction and a Streamlit web application.
 
-## 8. Project Folder Structure
+## 9. Project Folder Structure
 
 ```text
 mini-supportiq/
@@ -195,7 +207,7 @@ mini-supportiq/
 | requirements.txt | Project dependencies |
 | .gitignore | Excludes unnecessary files from Git |
 
-## 9. Model Performance
+## 10. Model Performance
 
 The project implements three model configurations.
 
@@ -228,7 +240,7 @@ The improved DistilBERT model achieved 91.23% test accuracy.
 
 *Note: The baseline metrics use macro averaging, whereas the DistilBERT metrics use weighted averaging. These averaging methods are different and should be considered when comparing model performance.*
 
-## 10. Sample Prediction
+## 11. Sample Prediction
 
 **Customer Query:**
 
@@ -254,7 +266,7 @@ My virtual card is not working
 
 The application uses a 70% confidence threshold as a heuristic to label predictions as High confidence or Needs review.
 
-## 11. Future Enhancements
+## 12. Future Enhancements
 
 - Expand the application to support additional banking intent categories.
 - Improve confidence-based prediction and manual review workflows.
@@ -262,7 +274,7 @@ The application uses a 70% confidence threshold as a heuristic to label predicti
 - Enhance the user interface and prediction reporting.
 - Integrate the application with external customer support systems.
 
-## 12. Project Summary
+## 13. Project Summary
 
 Mini-SupportIQ demonstrates an end-to-end NLP-based banking customer intent classification workflow, covering dataset preparation, baseline machine learning, transformer-based model improvement, evaluation and application development.
 

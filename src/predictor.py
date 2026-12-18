@@ -6,7 +6,7 @@ from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MODEL_PATH = PROJECT_ROOT / "mini_supportiq_improved_model"
+MODEL_PATH = PROJECT_ROOT / "Mini_SupportIQ_Improved_Model"
 
 # Prediction configuration
 CONFIDENCE_THRESHOLD = 70.0
